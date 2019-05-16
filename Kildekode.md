@@ -1,0 +1,1 @@
+[JSdoc](https://emkristi.github.io/kanji-webapplication/)
